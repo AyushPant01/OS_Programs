@@ -1,1 +1,1 @@
-# Os-alogorithms
+# OS-Algorithms
